@@ -14,10 +14,9 @@ I have hands-on experience in designing safety, automation, and monitoring syste
 ---
 
 ## 🛠️ Technical Skills
-- **Microcontrollers:** ESP32, Arduino  
-- **Communication:** LoRa, Bluetooth, Wi-Fi, MQTT  
-- **Sensors:** Current, Voltage, Temperature, Motion  
-- **Cloud:** Firebase, ThingSpeak  
+- **Microcontrollers:** ESP32, Arduino,Raspberry pi 
+- **Communication:** LoRa, Bluetooth, Wi-Fi, MQTT, I2C , SPI , UART
+- **Cloud:** Firebase, ThingSpeak
 - **Domains:** IoT, Embedded Systems, Drone Technology  
 
 ---
